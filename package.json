@@ -1,0 +1,8 @@
+{
+  "name": "confirma-consulta",
+  "version": "0.2.0",
+  "description": "Mensagens de confirmação de consultas para clínicas",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}

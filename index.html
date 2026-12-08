@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirma Consulta</title>
+<style>
+body{background:#0d0d0d;color:#f4f1ea;font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px}
+h1,h2{font-family:Georgia,serif;font-weight:400}h2{color:#c9ae73;font-size:1.1rem;margin-top:28px}
+label{display:block;margin-top:12px}
+input,textarea,select{width:100%;box-sizing:border-box;background:#171717;color:inherit;border:1px solid #333;border-radius:4px;padding:10px;font:inherit}
+button{margin:8px 8px 0 0;background:none;color:#c9ae73;border:1px solid #c9ae73;border-radius:4px;padding:8px 16px;cursor:pointer}
+a,summary{color:#c9ae73}summary{margin-top:8px;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>Confirma Consulta</h1>
+<p>Mensagens para confirmar consultas. Dados de pacientes não são salvos. Ao usar o botão do WhatsApp, o número e a mensagem são enviados ao WhatsApp.</p>
+<div id="dados">
+<label>Idioma das mensagens <select id="idioma"><option value="pt-BR">Português</option><option value="en">English</option><option value="es">Español</option></select></label>
+<label>Nome do paciente <input id="nome"></label>
+<label>WhatsApp com DDD <input id="telefone" type="tel"></label>
+<label>Data <input id="data" type="date"></label>
+<label>Horário <input id="hora" type="time"></label>
+<label>Nome da clínica <input id="clinica"></label>
+</div>
+<button id="agenda">Baixar evento de agenda</button>
+<button id="restaurar">Restaurar modelos</button>
+<div id="msgs"></div>
+<h2>Vários pacientes</h2>
+<label>Um por linha: nome;telefone;dd/mm/aaaa;hh:mm <textarea id="lista" rows="4"></textarea></label>
+<label>Etapa <select id="etapa"><option value="0">Ao agendar</option><option value="1" selected>2 dias antes</option><option value="2">No dia</option><option value="3">Faltou</option></select></label>
+<button id="gerar">Gerar mensagens</button>
+<div id="resultado"></div>
+<script src="src/core.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
